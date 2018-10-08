@@ -58,3 +58,9 @@ finishes, the program is informed and gets access to the result (for example, th
 ### Callbacks
 * One approach to asynchronous programming is to make functions that perform a slow action take an extra argument, a callback function.
      * The action is started, and when it finishes, the callback function is called with the result.
+* In a way, asynchronicity is contagious. Any function that calls a function
+that works asynchronously must itself be asynchronous, using a callback or
+similar mechanism to deliver its result.
+
+### Promises
+* A promise is an asynchronous action that may complete at some point and produce a value. It is able to notify anyone who is interested when its value is available.
