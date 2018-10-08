@@ -116,3 +116,36 @@ return "nothing";
 // → Caught failure Error: Fail
 // → Handler 2 nothing
 ```
+
+* To build an asynchronous loop, for the retries, we need to use a recursive
+function — a regular loop doesn’t allow us to stop and wait for an asynchronous
+action.
+* Promise.resolve is used to convert the value returned by handler to a
+promise if it isn’t already.
+* When working with collections of promises running at the same time, the
+Promise.all function can be useful. It returns a promise that waits for all of
+the promises in the array to resolve and then resolves to an array of the values
+that these promises produced (in the same order as the original array).
+
+```
+requestType("ping", () => "pong");
+function availableNeighbors(nest) {
+let requests = nest.neighbors.map(neighbor => {
+return request(nest, neighbor, "ping")
+.then(() => true, () => false);
+});
+return Promise.all(requests).then(result => {
+return nest.neighbors.filter((_, i) => result[i]);
+});
+}
+```
+
+_* When a neighbor isn’t available, we don’t want the entire combined promise_
+_to fail since then we still wouldn’t know anything. So the function that is_
+_mapped over the set of neighbors to turn them into request promises attaches_
+_handlers that make successful requests produce true and rejected ones produce_
+_false._
+_* In the handler for the combined promise, filter is used to remove those_
+_elements from the neighbors array whose corresponding value is false. This_
+_makes use of the fact that filter passes the array index of the current element_
+_190 as a second argument to its filtering function (map, some, and similar higherorder array methods do the same)._
