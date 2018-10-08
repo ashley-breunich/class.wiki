@@ -20,3 +20,28 @@ fs.readFile('/foo.txt', function(err, data) {
 * With a solid callback protocol in hand, you are no longer limited to using one callback at a time. Callbacks can be called in parallel, in a queue, in serial, or any other combination you can imagine. 
     * If you want to read in 10 different files, or make 100 different API calls, there’s no reason to make them 
     one-at-a-time.
+
+## File System 
+* File I/O is provided by simple wrappers around standard POSIX functions. 
+* To use this module do require('fs'). 
+* All the methods have asynchronous and synchronous forms.
+
+Asynchronous
+
+```
+const fs = require('fs');
+
+fs.unlink('/tmp/hello', (err) => {
+  if (err) throw err;
+  console.log('successfully deleted /tmp/hello');
+});
+```
+
+Synchronous
+
+```
+const fs = require('fs');
+
+fs.unlinkSync('/tmp/hello');
+console.log('successfully deleted /tmp/hello');
+```
