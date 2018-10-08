@@ -64,3 +64,26 @@ similar mechanism to deliver its result.
 
 ### Promises
 * A promise is an asynchronous action that may complete at some point and produce a value. It is able to notify anyone who is interested when its value is available.
+* The easiest way to create a promise is by calling Promise.resolve. This
+function ensures that the value you give it is wrapped in a promise.
+
+```
+let fifteen = Promise.resolve(15);
+fifteen.then(value => console.log(`Got ${value}`));
+// → Got 15
+```
+* To get the result of a promise, you can use its then method. This registers a
+callback function to be called when the promise resolves and produces a value.
+* The then method returns another promise, which resolves to the value that the handler function returns or, if that returns a promise, waits for that promise and then resolves to its result.
+* To create a promise, you can use Promise as a constructor 
+   * It expects a function as an argument (which it immediately calls), passing it a function that is can use to resolve the promise. 
+
+```
+function storage(nest, name) {
+return new Promise(resolve => {
+nest.readStorage(name, result => resolve(result));
+});
+}
+storage(bigOak, "enemies")
+.then(value => console.log("Got", value));
+```
