@@ -49,4 +49,18 @@ _* One major drawback to delegation is that it’s not very good for storing sta
 * Functional inheritance makes use of a factory function and then tacks on new properties using concatenative inheritance.
 
 ### Stamps
-* Stamps are composable factory functions.
+* A stamp is a composable factory function that returns object instances based on its descriptor.
+
+```
+stamp(options?: Object, ...args?: [...Any]) => instance: Object
+```
+
+* Stamps have a method called `.compose()`:
+
+```
+Stamp.compose(...args?: [...Composable]) => Stamp
+
+```
+
+### Descriptor
+* Composable descriptor (or just descriptor) is a meta data object which contains the information necessary to create an object instance.
