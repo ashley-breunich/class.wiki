@@ -101,3 +101,18 @@ given to the right function.
 * Resolve handlers (then) are called ONLY when the action is successful and rejections are automatically propagate to the new promise that is returned by then. 
 * Much like resolving a promise provides a value, rejecting one also provides
 one, usually called the reason of the rejection.
+* To explicitly handle such rejections, promises have a catch method that
+registers a handler to be called when the promise is rejected, similar to how
+then handlers handle normal resolution.
+
+```
+new Promise((_, reject) => reject(new Error("Fail")))
+.then(value => console.log("Handler 1"))
+.catch(reason => {
+console.log("Caught failure " + reason);
+return "nothing";
+})
+.then(value => console.log("Handler 2", value));
+// → Caught failure Error: Fail
+// → Handler 2 nothing
+```
