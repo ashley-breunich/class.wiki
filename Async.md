@@ -87,3 +87,17 @@ nest.readStorage(name, result => resolve(result));
 storage(bigOak, "enemies")
 .then(value => console.log("Got", value));
 ```
+
+### Failure 
+* Regular JavaScript computations can fail by throwing an exception.
+* A widely used convention is that the first argument to the callback is used
+to indicate that the action failed, and the second contains the value produced
+by the action when it was successful. Such callback functions must always
+check whether they received an exception and make sure that any problems
+they cause, including exceptions thrown by functions they call, are caught and
+given to the right function.
+* RESOLVED = The action finished successfully.
+* REJECTED = The action failed. 
+* Resolve handlers (then) are called ONLY when the action is successful and rejections are automatically propagate to the new promise that is returned by then. 
+* Much like resolving a promise provides a value, rejecting one also provides
+one, usually called the reason of the rejection.
