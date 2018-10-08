@@ -88,3 +88,6 @@ The constructed form looks like this:
 var myObj = new Object();
 myObj.key = value;
 ```
+
+* It's a common mis-statement that "everything in JavaScript is an object". This is clearly not true.
+
