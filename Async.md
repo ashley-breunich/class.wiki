@@ -139,13 +139,46 @@ return nest.neighbors.filter((_, i) => result[i]);
 });
 }
 ```
-
 _* When a neighbor isn’t available, we don’t want the entire combined promise_
 _to fail since then we still wouldn’t know anything. So the function that is_
 _mapped over the set of neighbors to turn them into request promises attaches_
 _handlers that make successful requests produce true and rejected ones produce_
 _false._
-_* In the handler for the combined promise, filter is used to remove those_
+_ In the handler for the combined promise, filter is used to remove those_
 _elements from the neighbors array whose corresponding value is false. This_
 _makes use of the fact that filter passes the array index of the current element_
 _190 as a second argument to its filtering function (map, some, and similar higherorder array methods do the same)._
+
+### Network Flooding
+* This style of network communication is called flooding—it floods the network
+with a piece of information until all nodes have it.
+
+## Async Functions
+* An async function is marked by the word async before the function keyword. Methods can also be made async by writing async before their name. When
+such a function or method is called, it returns a promise. As soon as the body
+returns something, that promise is resolved. If it throws an exception, the
+promise is rejected.
+* Inside an async function, the word await can be put in front of an expression
+to wait for a promise to resolve and only then continue the execution of the
+function.
+
+## Generators
+* This ability of functions to be paused and then resumed again is not exclusive
+to async functions. JavaScript also has a feature called generator functions.
+These are similar, but without the promises.
+* You can define a function with function* to make it a generator function
+
+```
+function* powers(n) {
+for (let current = n;; current *= n) {
+yield current;
+}
+}
+for (let power of powers(3)) {
+if (power > 50) break;
+console.log(power);
+}
+// → 3
+// → 9
+// → 27
+```
