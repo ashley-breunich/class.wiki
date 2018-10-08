@@ -8,13 +8,6 @@
 
 ```
 fs.readFile('/foo.txt', function(err, data) {
-  // TODO: Error Handling Still Needed!
-  console.log(data);
-});
-```
-
-```
-fs.readFile('/foo.txt', function(err, data) {
   // If an error occurred, handle it (throw, propagate, etc)
   if(err) {
     console.log('Unknown Error');
@@ -24,3 +17,6 @@ fs.readFile('/foo.txt', function(err, data) {
   console.log(data);
 });
 ```
+* With a solid callback protocol in hand, you are no longer limited to using one callback at a time. Callbacks can be called in parallel, in a queue, in serial, or any other combination you can imagine. 
+    * If you want to read in 10 different files, or make 100 different API calls, there’s no reason to make them 
+    one-at-a-time.
