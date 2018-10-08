@@ -69,3 +69,22 @@ Stamp.compose(...args?: [...Composable]) => Stamp
 2. `properties` — A set of properties that will be added to new object instances by assignment.
 3. `initializers` — An array of functions that will run in sequence. Stamp details and arguments get passed to initializers.
 4. `staticProperties` — A set of static properties that will be copied by assignment to the stamp.
+
+## Objects: 
+* Objects come in two forms: the declarative (literal) form, and the constructed form.
+
+* The literal syntax for an object looks like this:
+
+```
+var myObj = {
+	key: value
+	// ...
+};
+```
+
+The constructed form looks like this:
+
+```
+var myObj = new Object();
+myObj.key = value;
+```
