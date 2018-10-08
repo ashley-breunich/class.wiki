@@ -42,3 +42,11 @@ console.log(msg);
 ```
 
 _* One major drawback to delegation is that it’s not very good for storing state. If you try to store state as objects or arrays, mutating any member of the object or array will mutate the member for every instance that shares the prototype. In order to preserve instance safety, you need to make a copy of the state for each object._
+
+* Concatenative inheritance: The process of copying the properties from one object to another, without retaining a reference between the two objects. It relies on JavaScript’s dynamic object extension feature.
+
+### Functional Inheritance
+* Functional inheritance makes use of a factory function and then tacks on new properties using concatenative inheritance.
+
+### Stamps
+* Stamps are composable factory functions.
