@@ -182,3 +182,4 @@ console.log(power);
 // → 9
 // → 27
 ```
+* An async function is a special type of generator 
