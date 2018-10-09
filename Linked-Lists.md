@@ -9,7 +9,7 @@
 * Head: The Head is a reference type of type Node to the first node in a linked list.
 * Current: The Current reference is a reference type of type Node that is currently being looked at. This node is traditionally used when traversing through a full linked list. When traversing, you typically reset the current to the head to guarantee you are starting from the beginning of the linked list.
 
-### Traversal
+#### Traversal
 * When traversing a linked list, you are not able to use a foreach or for loop. We depend on the Next value in each node to guide us where the next reference is pointing.
 * The best way to approach a traversal is through the use of a while() loop - this allows us to check that the next node in the list is NOT NULL. 
     * If we accidentally end up trying to traverse on a node that is null, a NullReferenceException gets thrown and our program will crash/end.
@@ -47,3 +47,7 @@ _If the Current node does not contain the value we are looking for, we then must
 _At this point, the while loop is re-evaluated. Step 3 & 4 will continue until Current reaches the last node of the linked list. We will know we are at the last node in the linked list because the Next property of the last node will be the value of null. Once this condition becomes true, the while loop breaks, and we now know that we are at the end._
 
 _Once we hit the end, we then make a check to see if value of the node that Current is pointing towards is the value we are looking for. If it is, it will return the Current node, else it will return null._
+
+#### Big 0
+* n represents the number of nodes in the linked list
+* The Big O of space for a ‘Find’ would be a O(1). This is because there is no additional space being used than what is already given to us with the linked list input.
