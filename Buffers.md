@@ -66,3 +66,49 @@ for (const b of buf) {
   console.log(b);
 }
 ```
+* Additionally, the buf.values(), buf.keys(), and buf.entries() methods can be used to create iterators.
+
+#### Notes from Medium 
+* Buffer is a mechanism for reading or manipulating streams of binary data. The Buffer class was introduced as part of the Node.js API to make it possible to interact with octet streams in the context of things like TCP streams and file system operations.
+    * Simplified: The Buffer class was introduced as part of the Node.js API to make it possible to manipulate or interact with streams of binary data.
+* Each number in a binary, each 1 and 0 in a set are called a Bit, which is a short form of Binary digIT.
+* To store any character in binaries, Computers will first convert that character to a number, then convert that number to its binary representation.
+* Character Sets are already defined rules of what exact number represents each character. We have different definitions of these rules.The very popular ones include Unicode and ASCII. 
+* UTF-8 states that characters should be encoded in bytes. A byte is a set of eight bits — eight 1s and 0s. So eight 1s and 0s should be used to represent the Code Point of any character in binary.
+* Stream in Node.js simply means a sequence of data being moved from one point to the other over time. 
+* Typically, the movement of data is usually with the intention to process it, or read it, and make decisions based on it. But there is a minimum and a maximum amount of data a process could take over time.
+* So if the rate the data arrives is faster than the rate the process consumes the data, the excess data need to wait somewhere for its turn to be processed. On the other hand, if the process is consuming the data faster than it arrives, the few data that arrive earlier need to wait for a certain amount of data to arrive before being sent out for processing.
+* That “waiting area” is the buffer! It is a small physical location in your computer, usually in the RAM, where data are temporally gathered, wait, and are eventually sent out for processing during streaming.
+* Node.js can’t control the speed or time of data arrival, the speed of the stream. It only can decide when it’s time to send out the data. If it’s not yet time, Node.js will put them in the buffer — the “waiting area” — a small location in the RAM, until it’s time to send them out for processing.
+* While in the buffer, we can manipulate or interact with the binary data being streamed.
+```
+// Create an empty buffer of size 10. 
+// A buffer that only can accommodate 10 bytes.
+const buf1 = Buffer.alloc(10);
+// Create a buffer with content
+const buf2 = Buffer.from("hello buffer");
+```
+* Once your buffer has been created, you can start interacting with it
+```
+// Examine the structure of a buffer
+buf1.toJSON()
+// { type: 'Buffer', data: [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ] }
+// an empty buffer
+buf2.toJSON()
+// { type: 'Buffer',
+     data: [ 
+       104, 101, 108, 108, 111, 32, 98, 117, 102, 102, 101, 114 
+     ] 
+   }
+// the toJSON() method presents the data as the Unicode Code Points of the characters
+// Examine the size of a buffer
+buf1.length // 10
+buf2.length // 12. Auto-assigned based on the initial content when created.
+// Write to a buffer
+buf1.write("Buffer really rocks!") 
+
+// Decode a buffer
+buf1.toString() // 'Buffer rea'
+//oops, because buf1 is created to contain only 10 bytes, it couldn't accommodate the rest of the characters
+// Compare two buffers
+``
