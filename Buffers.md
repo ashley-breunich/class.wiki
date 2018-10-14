@@ -111,4 +111,4 @@ buf1.write("Buffer really rocks!")
 buf1.toString() // 'Buffer rea'
 //oops, because buf1 is created to contain only 10 bytes, it couldn't accommodate the rest of the characters
 // Compare two buffers
-``
+```
