@@ -16,5 +16,20 @@ HTTP stands for Hypertext Transfer Protocol. It's a stateless, application-layer
 * TRACE: used to retrieve the hops that a request takes to round trip from the server. Each intermediate proxy or gateway would inject its IP or DNS name into the Via header field. This can be used for diagnostic purposes.
 * OPTIONS: used to retrieve the server capabilities. On the client-side, it can be used to modify the request based on what the server can support.
 
+#### Status Codes
+* 1xx: Informational Messages
+* 2xx: Successful
+* 3xx: Redirection
+* 4xx: Client Error
+* 5xx: Server Error
 
+#### Request and Response Message Formats 
+```
+message = <start-line>
+          *(<message-header>)
+          CRLF
+          [<message-body>]
 
+<start-line> = Request-Line | Status-Line 
+<message-header> = Field-Name ':' Field-Value
+```
