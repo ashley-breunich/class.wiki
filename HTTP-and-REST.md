@@ -66,3 +66,24 @@ entity-header  = Allow
                | Expires           
                | Last-Modified
 ```
+
+#### Request Format
+```
+Request-Line = Method SP URI SP HTTP-Version CRLF
+Method = "OPTIONS"
+       | "HEAD"  
+       | "GET"  
+       | "POST"  
+       | "PUT"  
+       | "DELETE"  
+       | "TRACE"
+```
+
+#### Response Format 
+Status-Line = HTTP-Version SP Status-Code SP Reason-Phrase CRLF
+
+#### Tools to View HTTP Traffic 
+* Chrome/Webkit inspector - favorite amongst web developers
+* Fiddler - Windows Machines
+* Charles Proxy - OSX
+* curl, tcpdump, tshark - Command Line 
