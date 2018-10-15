@@ -5,7 +5,7 @@ HTTP stands for Hypertext Transfer Protocol. It's a stateless, application-layer
 * Communication between a host and a client occurs, via a request/response pair. The client initiates an HTTP request message, which is serviced through a HTTP response message in return.
 
 #### Parts of a URL
-![](https://cdn.tutsplus.com/net/authors/jeremymcpeak/http1-url-structure.png)
+[Parts of a URL](https://cdn.tutsplus.com/net/authors/jeremymcpeak/http1-url-structure.png)
 
 
 
