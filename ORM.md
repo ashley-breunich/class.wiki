@@ -1,4 +1,4 @@
-## SQL VS. NoSQL DATABASES
+## SQL VS. NoSQL Databases
 
 #### SQL Databases 
 * Primarily referred to as Relational Databases 
@@ -24,3 +24,9 @@
 * For some NoSQL database you still have to rely on community support, and only limited outside experts are available for you to set up and deploy your large scale NoSQL deployments
 * Follows the Brewers CAP theorem - (Consistency, Availability and Partition tolerance)
 * NoSQL databases can be classified on the basis of way of storing data as graph databases, key-value store databases, document store databases, column store database and XML databases
+
+## NoSQL Data Modeling Techniques
+* NoSQL data modeling often starts from the application-specific queries as opposed to relational modeling. The main design theme is “What questions do I have?”  
+* NoSQL data modeling often requires a deeper understanding of data structures and algorithms than relational database modeling does. 
+
+###### Denormalization
