@@ -42,5 +42,42 @@
 * Joins are often handled at design time as opposed to relational models where joins are handled at query execution time.
 
 ###### Atomic Aggregates
-*  Atomic Aggregates as a data modeling technique is not a complete transactional solution, but if the store provides certain guaranties of atomicity, locks, or test-and-set instructions then Atomic Aggregates can be applicable.
+*  Atomic Aggregates as a data modeling technique is not a complete transactional solution, but if the store provides certain guarantees of atomicity, locks, or test-and-set instructions then Atomic Aggregates can be applicable.
 
+###### Enumerable Keys
+* Perhaps the greatest benefit of an unordered Key-Value data model is that entries can be partitioned across multiple servers by just hashing the key. 
+
+###### Dimensionality Reduction
+* Dimensionality Reduction is a technique that allows one to map multidimensional data to a Key-Value model or to other non-multidimensional models.
+
+###### Dimensionality Reduction
+* Index Table is a very straightforward technique that allows one to take advantage of indexes in stores that do not support indexes internally. 
+* The idea is to create and maintain a special table with keys that follow the access pattern. For example, there is a master table that stores user accounts that can be accessed by user ID.
+
+###### Composite Key Index
+* Composite key is a very generic technique, but it is extremely beneficial when a store with ordered keys is used. 
+* Composite keys in conjunction with secondary sorting allows one to build a kind of multidimensional index.
+
+###### Aggregation with Composite Keys
+* Composite keys may be used not only for indexing, but for different types of grouping.
+
+###### Tree Aggregation
+* Trees or even arbitrary graphs (with the aid of denormalization) can be modeled as a single record or document.
+
+###### Adjacency Lists
+* Adjacency Lists are a straightforward way of graph modeling – each node is modeled as an independent record that contains arrays of direct ancestors or descendants. 
+
+###### Materialized Paths
+* Materialized Paths is a technique that helps to avoid recursive traversals of tree-like structures. This technique can be considered as a kind of denormalization.
+* The idea is to attribute each node by identifiers of all its parents or children, so that it is possible to determine all descendants or predecessors of the node without traversal. 
+
+###### Nested Sets
+* Nested sets is a standard technique for modeling tree-like structures. 
+* The idea is to store the leafs of the tree in an array and to map each non-leaf node to a range of leafs using start and end indexes.
+* This structure is pretty efficient for immutable data because it has a small memory footprint and allows one to fetch all leafs for a given node without traversals.
+
+###### Nested Documents Flattening: Numbered Field Names
+* This approach is not really scalable because query complexity grows rapidly as a function of the number of nested structures.
+
+###### Nested Documents Flattening: Proximity Queries
+* The idea is to use proximity queries that limit the acceptable distance between words in the document.
