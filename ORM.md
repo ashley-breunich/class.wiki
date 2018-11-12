@@ -30,3 +30,17 @@
 * NoSQL data modeling often requires a deeper understanding of data structures and algorithms than relational database modeling does. 
 
 ###### Denormalization
+* The copying of the same data into multiple documents or tables in order to simplify/optimize query processing or to fit the user’s data into a particular data model. 
+* Using denormalization one can group all data that is needed to process a query in one place. This often means that for different query flows the same data will be accessed in different combinations. Hence we need to duplicate data, which increases total data volume.
+* Denormalization allows one to store data in a query-friendly structure to simplify query processing.
+
+###### Aggregates
+* All major genres of NoSQL provide soft schema capabilities in one way or another.
+* Soft schema allows one to form classes of entities with complex internal structures (nested entities) and to vary the structure of particular entities.
+
+###### Application Side Joins
+* Joins are often handled at design time as opposed to relational models where joins are handled at query execution time.
+
+###### Atomic Aggregates
+*  Atomic Aggregates as a data modeling technique is not a complete transactional solution, but if the store provides certain guaranties of atomicity, locks, or test-and-set instructions then Atomic Aggregates can be applicable.
+
