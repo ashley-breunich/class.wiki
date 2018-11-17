@@ -10,8 +10,9 @@
 
 #### Depth-First Traversal
 A traversal that traverses the depth (height) of the tree. The below traversals determine at which point the Root is looked at.
-1. Preorder :: Root, Left, Right
-2. Inorder :: Left, Root, Right
-3. Postorder :: Left, Right, Root
+1. **Preorder** :: Root, Left, Right
+2. **Inorder** :: Left, Root, Right
+3. **Postorder** :: Left, Right, Root
 
+_The most common way to traverse through a tree is to use recursion. With these traversals, we rely on the call stack to navigate back up the tree when we have reached the end._
 
