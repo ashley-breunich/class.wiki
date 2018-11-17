@@ -2,3 +2,17 @@ Basic access authentication is a method for an HTTP user agent (IE: a web browse
 
 * It's the simplest technique for enforcing access controls to web resources - does not require cookies, session identifiers or login pages. Instead, it uses standard fields in the HTTP header, removing the need for handshakes. 
 * Basic authentication provides no confidentiality protection for the transmitted credentials. They are merely encoded wit Base64 in transit BUT not encrypted or hashed in any way. 
+
+## What is JSON Web Token
+JSON Web Token (JWT) is an open standard that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. It can be trusted/verified because it is digitally signed (either by a secret or a public/private key).
+
+JSON Web Tokens are useful for authorization (this is the most common scenario for using JWT) or Information Exchange. **Single Sign On** is a feature that widely uses JWT nowadays, because of its small overhead and its ability to be easily used across different domains.
+
+#### JSON Web Token Structure
+Contains three parts separated by dots: Header.Payload.Signature
+
+A JWT typically looks like this: xxxxx.yyyyy.zzzzz
+
+**Header:** Typically consists of two parts - the type of the token, which is JWT, and the hashing algorithm being used, such as HMAC SHA256 or RSA.
+
+
