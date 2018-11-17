@@ -15,3 +15,19 @@ The resource owner is the person who is giving access to some portion of their a
 * You must register a redirect URI to be used for redirecting users to for web server, browser-based, or mobile apps.
 * The client ID is considered public information and is used to build login URLs, or included in Javascript source code on a page.
 * The client secret must be kept confidential. 
+
+#### Token Exchange 
+```
+POST https://api.authorization-server.com/token
+  grant_type=authorization_code&
+  code=AUTH_CODE_HERE&
+  redirect_uri=REDIRECT_URI&
+  client_id=CLIENT_ID&
+  client_secret=CLIENT_SECRET
+```
+
+* **grant_type=authorization_code:** The grant type for this flow is authorization_code
+code=AUTH_CODE_HERE - This is the code you received in the query string
+* **redirect_uri=REDIRECT_URI:** Must be identical to the redirect URI provided in the original link
+* **client_id=CLIENT_ID:** The client ID you received when you first created the application
+* client_secret=CLIENT_SECRET: Since this request is made from server-side code, the secret is included
