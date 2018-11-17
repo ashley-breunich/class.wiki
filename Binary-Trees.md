@@ -11,6 +11,8 @@
 #### Depth-First Traversal
 A traversal that traverses the depth (height) of the tree. The below traversals determine at which point the Root is looked at.
 1. **Preorder** :: Root, Left, Right
+   * PreOrder means that the _**root**_ has to be looked at first. - then we look to see if there is a a left child present. 
+   * This process continues until we reach a Leaf. The leaf then will pop off the call stack and the root is reassigned back to the root above it, where it will look for a right node. 
 2. **Inorder** :: Left, Root, Right
 3. **Postorder** :: Left, Right, Root
 
