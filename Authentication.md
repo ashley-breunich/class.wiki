@@ -27,4 +27,4 @@ HMACSHA256(
   base64UrlEncode(payload),
   secret)
 ```
-Use (this link)[https://jwt.io/] to DEBUG your token.
+Use [this link](https://jwt.io/) to DEBUG your token.
