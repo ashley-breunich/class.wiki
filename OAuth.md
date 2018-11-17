@@ -11,3 +11,7 @@ This is the server that presents the interface where the user approves or denies
 #### The User: "Resource Owner"
 The resource owner is the person who is giving access to some portion of their account.
 
+## Creating an App 
+* You must register a redirect URI to be used for redirecting users to for web server, browser-based, or mobile apps.
+* The client ID is considered public information and is used to build login URLs, or included in Javascript source code on a page.
+* The client secret must be kept confidential. 
