@@ -61,4 +61,4 @@ _The maximum width, for a “perfect” binary tree, is 2^(H-1), where H is the 
 
 ##### Big O
 * The Big O of a Binary Search Tree for **insertion and search is O(log n)**. This means that we are always able to reduce the number of searches we do of a logarithmic value each time because of how the tree is structured. Each traversal we do in a Binary Search Tree helps us eliminate the branches of the opposite direction we traverse.
-* The Big O space of a Binary Search Tree (BST) search would be** O(1)**. During the search, we are not allocating any additional space when searching for a node.
+* The Big O space of a Binary Search Tree (BST) search would be **O(1)**. During the search, we are not allocating any additional space when searching for a node.
