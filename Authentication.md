@@ -11,8 +11,11 @@ JSON Web Tokens are useful for authorization (this is the most common scenario f
 #### JSON Web Token Structure
 Contains three parts separated by dots: Header.Payload.Signature
 
-A JWT typically looks like this: xxxxx.yyyyy.zzzzz
+A JWT typically looks like this: 
+```
+xxxxx.yyyyy.zzzzz
+```
 
 **Header:** Typically consists of two parts - the type of the token, which is JWT, and the hashing algorithm being used, such as HMAC SHA256 or RSA.
 
-
+**Payload:** Contains the claims. Claims are statements about an entity (typically, the user) and additional data. There are three types of claims: registered, public, and private claims.
