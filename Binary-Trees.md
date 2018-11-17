@@ -47,5 +47,14 @@ ALGORITHM BreadthFirst(root)
 Trees that only contain no more than 2 children. There is not a specific sorting order for a binary tree - nodes can be added into the tree wherever space allows. 
 * One strategy for adding a new node to a binary tree is to fill all “child” spots from the top down. To do so, we would leverage the use of breadth-first traversal.
 
-###### Big O
-* The Big O time of an **insertion** an searching in a Binary tree **will always be O(n).**
+##### Big O
+* The Big O time of an **insertion** an searching in a Binary tree **will always be O(n).** n the worst case scenario, we will have to search the whole tree for the specified value, or the place where we want to insert a new node.
+* The Big O space for a **node insertion using breadth-first** will be **an O(w)**, with “w” being the largest width of the tree. This is because at the worst case scenario, the queue will contain all of the nodes at the tree’s widest point.
+
+_The maximum width, for a “perfect” binary tree, is 2^(H-1), where H is the height of the tree. Height can be calculated as lg n. Drawing a small example reveals the pattern very quickly._
+
+#### Binary Search Trees
+* Has structure attached to it 
+* The tree is organized in a manner where all values that are smaller than the root are placed to the left and all values that are larger than the root are placed to the right. 
+* Searching a BST can be done quickly, because all you do is compare the node you are searching for against each root of the tree. Dependent on the value being larger or smaller, will determine the direction on which you will traverse.
+   * The best way to approach a BST search is **with a while loop**. The condition within this while loop would be to keep running until it hits a leaf.
