@@ -1,3 +1,7 @@
+OAuth includes two main parts, obtaining an access token, and using the access token to make requests. OAuth 1.0 works best for desktop web browsers but fails to provide a good user experience for native desktop and mobile apps or alternative devices such as game or TV consoles.
+
+OAuth 2 supports a better user experience for native applications and supports extending the protocol to provide compatibility with future device requirements.
+
 ## Roles 
 #### The Third-Party Application: "Client"
 The client is the application that is attempting to get access to the user's account. It needs to get permission from the user before it can do so.
