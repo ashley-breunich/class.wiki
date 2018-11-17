@@ -27,4 +27,10 @@ HMACSHA256(
   base64UrlEncode(payload),
   secret)
 ```
-Use [this link](https://jwt.io/) to DEBUG your token.
+**Use [this link](https://jwt.io/) to DEBUG your token.**
+
+#### Benefits of JSON Web Tokens Compared to Simple Web Tokens and Security Assertion Markup Language Tokens
+* JWT is more compact than SAML - It's a good choice to be passed in HTML and HTTP environments.
+* JWT and SAML tokens can use a public/private key pair in the form of a X.509 certificate for signing.
+* JSON parsers are common in most programming languages because they map directly to objects. Conversely, XML doesn't have a natural document-to-object mapping. This makes it easier to work with JWT than SAML assertions.
+* JWT is used at Internet scale. This highlights the ease of client-side processing of the JSON Web token on multiple platforms, especially mobile.
