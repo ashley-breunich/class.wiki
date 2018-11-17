@@ -43,5 +43,9 @@ ALGORITHM BreadthFirst(root)
 			breadth.Enqueue(front.RightChild)
 ```
 
+#### Binary Trees
+Trees that only contain no more than 2 children. There is not a specific sorting order for a binary tree - nodes can be added into the tree wherever space allows. 
+* One strategy for adding a new node to a binary tree is to fill all “child” spots from the top down. To do so, we would leverage the use of breadth-first traversal.
 
-
+###### Big O
+* The Big O time of an **insertion** an searching in a Binary tree **will always be O(n).**
