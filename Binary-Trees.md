@@ -58,3 +58,7 @@ _The maximum width, for a “perfect” binary tree, is 2^(H-1), where H is the 
 * The tree is organized in a manner where all values that are smaller than the root are placed to the left and all values that are larger than the root are placed to the right. 
 * Searching a BST can be done quickly, because all you do is compare the node you are searching for against each root of the tree. Dependent on the value being larger or smaller, will determine the direction on which you will traverse.
    * The best way to approach a BST search is **with a while loop**. The condition within this while loop would be to keep running until it hits a leaf.
+
+##### Big O
+* The Big O of a Binary Search Tree for **insertion and search is O(log n)**. This means that we are always able to reduce the number of searches we do of a logarithmic value each time because of how the tree is structured. Each traversal we do in a Binary Search Tree helps us eliminate the branches of the opposite direction we traverse.
+* The Big O space of a Binary Search Tree (BST) search would be** O(1)**. During the search, we are not allocating any additional space when searching for a node.
