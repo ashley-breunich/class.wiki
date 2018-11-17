@@ -1,4 +1,4 @@
-##Important Terminology
+## Important Terminology
 
 * Node - The individual item/data that make up the data structure
 * Root - The first/top Node in a tree
