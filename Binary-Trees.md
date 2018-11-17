@@ -18,3 +18,30 @@ A traversal that traverses the depth (height) of the tree. The below traversals 
 
 _The most common way to traverse through a tree is to use recursion. With these traversals, we rely on the call stack to navigate back up the tree when we have reached the end._
 
+_Notice the similarities between the three different traversals above. The biggest difference between each of the traversals is when you are looking at the root node._
+
+#### Breadth-First Traversal
+Iterates through the tree by going through each level of the tree node by node.
+
+* Traditionally the breadth-first traversal leverages a queue to traverse the width (or the breadth) of the tree.
+```
+ALGORITHM BreadthFirst(root)
+//INPUT <-- root node
+// OUTPUT <-- front node of queue to console
+
+    Queue breadth <-- new Queue()
+	breadth.Enqueue(root)
+		
+	while breadth.Peek
+	    Node front = breadth.Dequeue()
+		OUTPUT <-- front.Value
+
+		if front.LeftChild is not null
+			breadth.Enqueue(front.LeftChild)
+
+		if front.RightChild is not NULL
+			breadth.Enqueue(front.RightChild)
+```
+
+
+
