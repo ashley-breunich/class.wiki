@@ -16,7 +16,7 @@ The resource owner is the person who is giving access to some portion of their a
 * The client ID is considered public information and is used to build login URLs, or included in Javascript source code on a page.
 * The client secret must be kept confidential. 
 
-#### Token Exchange 
+#### Token Exchange for Web Server Apps 
 ```
 POST https://api.authorization-server.com/token
   grant_type=authorization_code&
@@ -30,4 +30,7 @@ POST https://api.authorization-server.com/token
 * **code=AUTH_CODE_HERE:** This is the code you received in the query string
 * **redirect_uri=REDIRECT_URI:** Must be identical to the redirect URI provided in the original link
 * **client_id=CLIENT_ID:** The client ID you received when you first created the application
-* client_secret=CLIENT_SECRET: Since this request is made from server-side code, the secret is included
+* **client_secret=CLIENT_SECRET:** Since this request is made from server-side code, the secret is included
+
+#### Mobile Apps & Single-Page Apps 
+Neither can maintain the confidentiality of their client secret, so the secret is not used. The flow is exactly the same as the authorization code flow with the web server app, but at the last step, the authorization code is exchanged for an access token without using the client secret.
