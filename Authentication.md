@@ -8,7 +8,7 @@ JSON Web Token (JWT) is an open standard that defines a compact and self-contain
 
 JSON Web Tokens are useful for authorization (this is the most common scenario for using JWT) or Information Exchange. **Single Sign On** is a feature that widely uses JWT nowadays, because of its small overhead and its ability to be easily used across different domains.
 
-#### JSON Web Token Structure
+### JSON Web Token Structure
 Contains three parts separated by dots: Header.Payload.Signature
 
 A JWT typically looks like this: 
@@ -29,7 +29,7 @@ HMACSHA256(
 ```
 **Use [this link](https://jwt.io/) to DEBUG your token.**
 
-#### Benefits of JSON Web Tokens Compared to Simple Web Tokens and Security Assertion Markup Language Tokens
+### Benefits of JSON Web Tokens Compared to Simple Web Tokens and Security Assertion Markup Language Tokens
 * JWT is more compact than SAML - It's a good choice to be passed in HTML and HTTP environments.
 * JWT and SAML tokens can use a public/private key pair in the form of a X.509 certificate for signing.
 * JSON parsers are common in most programming languages because they map directly to objects. Conversely, XML doesn't have a natural document-to-object mapping. This makes it easier to work with JWT than SAML assertions.
