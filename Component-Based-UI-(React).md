@@ -76,7 +76,7 @@ const element = React.createElement(
 );
 ```
 
-### Rendering Elements
+## Rendering Elements
 
 An element describes what you want to see on the screen. React elements are plain objects. React DOM takes care of updating the DOM to match the React elements
 
@@ -87,4 +87,6 @@ The root div is a "root" DOM node because everything inside it will be managed b
 const element = <h1>Hello, world</h1>;
 ReactDOM.render(element, document.getElementById('root'));
 ```
+React elements are **immutable**. Once you create an element, you can’t change its children or attributes. An element is like a single frame in a movie: _it represents the UI at a certain point in time_.
 
+**React ONLY update what is necessary!** React DOM compares the element and its children to the previous one, and only applies the DOM updates necessary to bring the DOM to the desired state.
