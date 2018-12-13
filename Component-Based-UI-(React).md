@@ -67,7 +67,7 @@ const element = (
   </h1>
 );
 ```
-AND
+**AND**
 ```
 const element = React.createElement(
   'h1',
@@ -75,3 +75,16 @@ const element = React.createElement(
   'Hello, world!'
 );
 ```
+
+### Rendering Elements
+
+An element describes what you want to see on the screen. React elements are plain objects. React DOM takes care of updating the DOM to match the React elements
+
+The root div is a "root" DOM node because everything inside it will be managed by React DOM. 
+
+##### How to Render React Element into a Root DOM Node
+```
+const element = <h1>Hello, world</h1>;
+ReactDOM.render(element, document.getElementById('root'));
+```
+
