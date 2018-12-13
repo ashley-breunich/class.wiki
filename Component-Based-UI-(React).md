@@ -55,3 +55,23 @@ _Note: React DOM uses camelCase property naming convention instead of HTML attri
 By default, React DOM escapes any values embedded in JSX before rendering them. Everything is converted to a string before being rendered. 
    * This helps prevent XSS (cross-site-scripting) attacks.
 
+#### JSX Represents Objects
+
+Babel compiles JSX down to React.createElement() calls: 
+
+ie: These two examples are identical:
+```
+const element = (
+  <h1 className="greeting">
+    Hello, world!
+  </h1>
+);
+```
+AND
+```
+const element = React.createElement(
+  'h1',
+  {className: 'greeting'},
+  'Hello, world!'
+);
+```
