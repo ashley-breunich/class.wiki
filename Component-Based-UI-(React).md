@@ -42,6 +42,16 @@ function getGreeting(user) {
 }
 ```
 
-Quotes = String literals
-{} = Allow you to embed a JavaScript expression in an attribute
+**" "** = String literals
+
+**{}** = Allow you to embed a JavaScript expression in an attribute
+
 * You should either use quotes (for string values) or curly braces (for expressions), but not both in the same attribute.
+
+_Note: React DOM uses camelCase property naming convention instead of HTML attribute names._
+
+#### JSX Prevents Injection Attacks
+
+By default, React DOM escapes any values embedded in JSX before rendering them. Everything is converted to a string before being rendered. 
+   * This helps prevent XSS (cross-site-scripting) attacks.
+
