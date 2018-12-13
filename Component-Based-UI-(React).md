@@ -27,3 +27,21 @@ ReactDOM.render(
 ```
 
 In the above example, you declare a variable called name and then use it inside JSX by wrapping it in curly braces.
+
+You can put any valid JavaScript expression inside the curly braces in JSX.
+
+After compilation, JSX expressions become regular JavaScript function calls and evaluate to JavaScript objects.
+
+##### Example of Logic in JSX
+```
+function getGreeting(user) {
+  if (user) {
+    return <h1>Hello, {formatName(user)}!</h1>;
+  }
+  return <h1>Hello, Stranger.</h1>;
+}
+```
+
+Quotes = String literals
+{} = Allow you to embed a JavaScript expression in an attribute
+* You should either use quotes (for string values) or curly braces (for expressions), but not both in the same attribute.
