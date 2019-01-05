@@ -1,7 +1,8 @@
-[The link for today's reading](https://redux.js.org/advanced/example-reddit-api) is a tutorial on the Reddit API. It contains mostly code samples so I am going to include a few that I found interesting or useful. 
+[The link for today's reading](https://redux.js.org/advanced/example-reddit-api) is a tutorial on the Reddit API. It contains mostly code samples so I am going to include one that I found particularly interesting or useful. 
 
 
 ## ACTION CREATORS & CONSTANTS
+The below code sample is important because it shows how the application is fetching data from a remote API which, based on the title of this reading, is the focus of today's assignment. 
 ```
 import fetch from 'cross-fetch'
 
