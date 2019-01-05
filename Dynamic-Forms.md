@@ -102,3 +102,20 @@ const CheckBox = (props) => {
 
 }
 ```
+
+This is a great way to CLEAR state:
+```
+handleClearForm(e) {
+
+      e.preventDefault();
+      this.setState({ 
+        newUser: {
+          name: '',
+          age: '',
+          gender: '',
+          skills: [],
+          about: ''
+        },
+      })
+  }
+```
