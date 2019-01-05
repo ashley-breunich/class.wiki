@@ -73,3 +73,32 @@ class FormContainer extends Component {
 export default FormContainer;
 }
 ```
+
+I thought this was an interesting way to check and see if a checkbox value exists:
+  * The line checked={ props.selectedOptions.indexOf(option) > -1 } might be confusing if you've never used JavaScript's indexOf method before. indexOf checks whether a particular item exists within an array and returns its index. Assuming that option holds a string, it checks whether the string exists within the selectedOptions and if the item doesn't exist in the array, it will return -1. This is the easiest way to populate values to a checkbox group in a form.
+```
+const CheckBox = (props) => {
+
+    return( <div>
+    <label for={props.name} className="form-label">{props.title}</label>
+    <div className="checkbox-group">
+      {props.options.map(option => {
+        return (
+          <label key={option}>
+            <input
+              className="form-checkbox"
+              id = {props.name}
+              name={props.name}
+              onChange={props.handleChange}
+              value={option}
+              checked={ props.selectedOptions.indexOf(option) > -1 }
+              type="checkbox" /> {option}
+          </label>
+        );
+      })}
+    </div>
+  </div>
+);
+
+}
+```
