@@ -3,6 +3,9 @@
 
 ## ACTION CREATORS & CONSTANTS
 The below code sample is important because it shows how the application is fetching data from a remote API which, based on the title of this reading, is the focus of today's assignment. 
+
+It looks like it is fetching a json file from the Reddit site and then dispatches the response it receives to the receivePosts function, which maps over each child element and returns that child element's data. It also adds a received date to each one. 
+
 ```
 import fetch from 'cross-fetch'
 
