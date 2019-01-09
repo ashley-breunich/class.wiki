@@ -57,3 +57,7 @@ _The defaultValue argument is only used when a component does not have a matchin
 ```
 Every Context object comes with a Provider React component that allows consuming components to subscribe to context changes.
 
+
+# [Hooks](https://reactjs.org/docs/hooks-overview.html)
+Hooks allow you to use state and other React features without writing a class
+* Backwards compatible 
