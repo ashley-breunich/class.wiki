@@ -60,4 +60,13 @@ Every Context object comes with a Provider React component that allows consuming
 
 # [Hooks](https://reactjs.org/docs/hooks-overview.html)
 Hooks allow you to use state and other React features without writing a class
-* Backwards compatible 
+* Backwards compatible.
+* Call it inside a function component to add some local state to it.
+* React will preserve this state between re-renders.
+
+Hooks are functions that let you “hook into” React state and lifecycle features from function components. 
+  * They don’t work inside classes — they let you use React without classes.
+  * useState is a built-in hook
+    * useState returns a pair: the current state value and a function that lets you update it. 
+   * You can call this function from an event handler or somewhere else. 
+   * It’s similar to this.setState in a class, except it doesn’t merge the old and new state together.
