@@ -14,3 +14,10 @@ _Access can and should be granted on a need-to-know basis. Security is more easi
 1. Reducing administrative work and IT support
 2. Maximizing operational efficiency
 3. Improving compliance
+
+## Best Practices for Implementing RBAC
+1. Current Status - Create a list of every software, hardware and app that has some sort of security.
+2. Current Roles - Determine what each individual team member does.
+3. Write a Policy 
+4. Make Changes - Once the current security status and roles are understood, it’s time to make the changes.
+5. Continually Adapt
