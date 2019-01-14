@@ -9,7 +9,7 @@ Role-based access control (RBAC) restricts network access based on a person's ro
 * **Administrative** - access for users that perform administrative tasks 
 
 ## Benefits of RBAC
-_Access can and should be granted on a need-to-know basis. Security is more easily maintained by limiting unnecessary access to sensitive information based on each user’s established role within the organization. _
+_Access can and should be granted on a need-to-know basis. Security is more easily maintained by limiting unnecessary access to sensitive information based on each user’s established role within the organization._
 
 1. Reducing administrative work and IT support
 2. Maximizing operational efficiency
