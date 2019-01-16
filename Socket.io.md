@@ -1,11 +1,13 @@
-## The Basics 
+# The Basics 
 
 * Combining sockets and React makes your app more "real-time"
 * In order to create a websocket service quickly, you can install socket.io with the following command: ```npm i --save socket.io```
 * Socket.io client library: ```npm i --save socket.io-client```
 
-**Websockets** are long-running duplex channels between the client and server. 
+**Websockets** are long-running duplex channels between the client and server over a single TCP connection. 
   * The most important thing to do on the server is to handle a connection of a client, so that you can publish (emit) events to that client. 
+  * With WebSockets, a client and a server will be able to talk to each other in real time, kind of like they were involved in a telephone call: once connected, a client will be able to receive data from the server, without any need to continuously refresh the web page.
+  * WebSockets work with an event-driven model: both the server and the client can react to events and messages.
 
 ### Sample Code - Server
 ```
