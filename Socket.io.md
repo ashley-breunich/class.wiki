@@ -7,7 +7,7 @@
 **Websockets** are long-running duplex channels between the client and server. 
   * The most important thing to do on the server is to handle a connection of a client, so that you can publish (emit) events to that client. 
 
-#### Sample Code - Server
+### Sample Code - Server
 ```
 const io = require('socket.io')();
 
@@ -25,7 +25,7 @@ io.listen(port);
 console.log('listening on port ', port);
 ```
 
-#### Sample Code - Client
+### Sample Code - Client
 ```
 import openSocket from 'socket.io-client';
 const  socket = openSocket('http://localhost:8000');
@@ -36,7 +36,7 @@ function subscribeToTimer(cb) {
 export { subscribeToTimer };
 ```
 
-#### Sample Code - React API File 
+### Sample Code - React API File 
 ```
 constructor(props) {
   super(props);
