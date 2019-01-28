@@ -37,4 +37,13 @@
 #### Mithril.js
 * Used for creating single-page applications on the client-side.
 * It is tiny (less than 8KB gzip), fast, provides routing and XHR utilities.
-* **Companies taht use Mithril:** Nike, Fitbit and Lichess
+* **Companies that use Mithril:** Nike, Fitbit and Lichess
+
+#### Polymer.js
+* Unlike any other JavaScript framework, Polymer is built to leverage the features that are present in the web platform to let developers build components.
+* **Companies that use Polymer:** YouTube, Google Play Music, Netflix 
+
+#### Node.js
+* It is used for building back-end services or APIs and developing server-side and networking applications.
+* Node handles multiple requests asynchronously with a non-blocking single-threaded event loop which is well suited for distributed systems that make a lot of network requests.
+* **Companies that use Node:** Uber, PayPay and Walmart
