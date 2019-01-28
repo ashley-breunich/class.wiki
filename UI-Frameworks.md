@@ -22,3 +22,19 @@
 * Has a widget-based approach called Ember Components.
 * Handlebars layout and Ember’s backend architecture allows writing developers own application-specific HTML tag.
 * **Companies that use Ember:** Apple Music 
+
+#### Vue.js
+* Is the fastest growing framework adopted by developers.
+* It is a lightweight progressive JS framework which gets a lot of its concepts from ReactJS and AngularJS. It has a template style similar to Angular and has component based props just like ReactJS.
+* The most significant advantage of choosing Vue over React is that in Vue, the component’s dependencies are tracked automatically during its rendering. Thus, the system knows which component needs to be re-rendered when a state changes.
+
+#### Backbone.js
+* It lets developers develop single page web applications and client-side applications that run in a web browser.
+* It offers MVP network, which abstracts the data into models, Document Object Model (DOM) into views and binds these two using events.
+* Unlike other frameworks, Backbone puts the developer in charge of choosing the right tool that works best for a given project. A templating engine of its own does not exist in Backbone.
+* **Companies that use Backbone:** Sony Entertainment Network, Airbnb, SoundCloud
+
+#### Mithril.js
+* Used for creating single-page applications on the client-side.
+* It is tiny (less than 8KB gzip), fast, provides routing and XHR utilities.
+* **Companies taht use Mithril:** Nike, Fitbit and Lichess
