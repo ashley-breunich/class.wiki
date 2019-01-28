@@ -47,3 +47,13 @@
 * It is used for building back-end services or APIs and developing server-side and networking applications.
 * Node handles multiple requests asynchronously with a non-blocking single-threaded event loop which is well suited for distributed systems that make a lot of network requests.
 * **Companies that use Node:** Uber, PayPay and Walmart
+
+#### Meteor.js
+* Open-source, full-stack and free JS framework.
+* It allows rapid prototyping and creates cross-platform codes.
+* Meteor integrates with other JavaScript frameworks such as React, Express and Angular. It also integrates with MongoDB and Cordova technology to build hybrid applications using HTML, CSS, and JS which run on WebView.
+
+#### Aurelia
+* A collection of open source modern JavaScript modules and is called as the “next-gen UI framework” written in ECMAScript.
+* Serves as a robust platform for building browser, desktop, and various mobile applications. 
+* **Companies that use Aurelia:** Freska, Ordami and BTEK Software
